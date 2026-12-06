@@ -4,7 +4,6 @@
 
 ![Language](https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c)
 ![School](https://img.shields.io/badge/42-Curriculum-black?style=for-the-badge)
-![Library](https://img.shields.io/badge/Static_Library-libft.a-success?style=for-the-badge)
 
 ## 📖 Description
 
